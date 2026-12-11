@@ -1,0 +1,28 @@
+FAIL M1 /work/sustainability-report-romar en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 26px/27.3px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.30 px
+PASS M3 /work/sustainability-report-romar en 390 (apilado) «SUSTAINABILITY» cabe en el ancho — borde derecho 315.2 de 390 (gutter 24) · scrollW 390
+FAIL M1 /work/sustainability-report-romar en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+PASS M3 /work/sustainability-report-romar en 1024 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 350.2 · columna de contenido 384.0 → 33.8 px
+FAIL M1 /work/sustainability-report-romar en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+PASS M3 /work/sustainability-report-romar en 1366 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 350.2 · columna de contenido 384.0 → 33.8 px
+FAIL M1 /work/sustainability-report-romar en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+PASS M3 /work/sustainability-report-romar en 1920 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 350.2 · columna de contenido 384.0 → 33.8 px
+FAIL M1 /work/sustainability-report-romar es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 26px/27.3px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.30 px
+PASS M3 /work/sustainability-report-romar es 390 (apilado) «Sustentabilidad» cabe en el ancho — borde derecho 246.9 de 390 (gutter 24) · scrollW 390
+FAIL M1 /work/sustainability-report-romar es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+FAIL M3 /work/sustainability-report-romar es 1024 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 391.0 · columna de contenido 384.0 → -7.0 px
+FAIL M1 /work/sustainability-report-romar es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+FAIL M3 /work/sustainability-report-romar es 1366 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 391.0 · columna de contenido 384.0 → -7.0 px
+FAIL M1 /work/sustainability-report-romar es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 40px/42px peso 700 · resto 17px/27.625px
+FAIL M2 /work/sustainability-report-romar es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 42.00 px
+FAIL M3 /work/sustainability-report-romar es 1920 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 391.0 · columna de contenido 384.0 → -7.0 px
+INFO M3 8 muestras · distancia mínima -7.0 px (/work/sustainability-report-romar es 1024, «Sustentabilidad»)
+PASS S alcance de archivos — 29 archivos cambiados contra main, 0 fuera de lo permitido
+
+8/25 aserciones en verde, 17 en rojo
