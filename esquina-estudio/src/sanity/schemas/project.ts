@@ -1,4 +1,5 @@
 import { defineType, defineField } from "sanity";
+import { countTextParagraphs } from "../../lib/project-text";
 
 export default defineType({
   name: "project",
@@ -181,12 +182,10 @@ export default defineType({
       // Studio y no en silencio.
       validation: (Rule) =>
         Rule.custom((value, context) => {
-          const spanish = Array.isArray(value) ? value.length : 0;
-          const english = Array.isArray(context.document?.content)
-            ? (context.document.content as Array<{ _type?: string }>).filter(
-                (block) => block?._type === "block",
-              ).length
-            : 0;
+          // Misma cuenta que el render: solo párrafos con texto, los blancos
+          // no cuentan en ninguno de los dos lados (`countTextParagraphs`).
+          const spanish = countTextParagraphs(value);
+          const english = countTextParagraphs(context.document?.content);
 
           if (spanish > english) {
             return `There are ${spanish} paragraphs here but only ${english} text paragraph(s) in the English field, so the last ${spanish - english} will not be shown. The order of text and images is set by the English field.`;

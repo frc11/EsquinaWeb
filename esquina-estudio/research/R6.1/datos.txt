@@ -1,0 +1,15 @@
+┌─────────┬────────────────────────────────┬───────────┬──────────┬───────────┬──────────┬─────────┐
+│ (index) │ slug                           │ enBloques │ enBlanco │ esBloques │ esBlanco │ corrido │
+├─────────┼────────────────────────────────┼───────────┼──────────┼───────────┼──────────┼─────────┤
+│ 0       │ 'la-nueva-estancia-veterinary' │ 3         │ 2        │ 1         │ 0        │ true    │
+│ 1       │ 'finer'                        │ 2         │ 1        │ 1         │ 0        │ true    │
+│ 2       │ 'casadey-aromas'               │ 3         │ 1        │ 2         │ 0        │ true    │
+│ 3       │ 'tukumi'                       │ 2         │ 1        │ 1         │ 0        │ true    │
+│ 4       │ 'brook-motors'                 │ 2         │ 1        │ 1         │ 0        │ true    │
+│ 5       │ 'reserva-el-taficillo'         │ 0         │ 0        │ 0         │ 0        │ false   │
+│ 6       │ 'matsu'                        │ 1         │ 0        │ 1         │ 0        │ false   │
+│ 7       │ 'akasha-blends'                │ 2         │ 1        │ 2         │ 1        │ false   │
+│ 8       │ 'sustainability-report-romar'  │ 2         │ 1        │ 1         │ 0        │ false   │
+│ 9       │ 'bricks-house'                 │ 2         │ 1        │ 1         │ 0        │ true    │
+│ 10      │ 'como-en-napoles'              │ 2         │ 1        │ 1         │ 0        │ true    │
+└─────────┴────────────────────────────────┴───────────┴──────────┴───────────┴──────────┴─────────┘

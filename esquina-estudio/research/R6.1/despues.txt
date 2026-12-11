@@ -1,0 +1,41 @@
+┌─────────┬────────────────────────────────┬────────┬───────┬────────┬────────┬──────┬───────┐
+│ (index) │ slug                           │ locale │ width │ blocks │ height │ ok   │ leaks │
+├─────────┼────────────────────────────────┼────────┼───────┼────────┼────────┼──────┼───────┤
+│ 0       │ 'la-nueva-estancia-veterinary' │ 'es'   │ 390   │ 3      │ 4158   │ true │ 0     │
+│ 1       │ 'la-nueva-estancia-veterinary' │ 'es'   │ 1920  │ 3      │ 11703  │ true │ 0     │
+│ 2       │ 'la-nueva-estancia-veterinary' │ 'en'   │ 1920  │ 3      │ 11736  │ true │ 0     │
+│ 3       │ 'finer'                        │ 'es'   │ 390   │ 2      │ 6062   │ true │ 0     │
+│ 4       │ 'finer'                        │ 'es'   │ 1920  │ 2      │ 18525  │ true │ 0     │
+│ 5       │ 'finer'                        │ 'en'   │ 1920  │ 2      │ 18558  │ true │ 0     │
+│ 6       │ 'casadey-aromas'               │ 'es'   │ 390   │ 3      │ 5499   │ true │ 0     │
+│ 7       │ 'casadey-aromas'               │ 'es'   │ 1920  │ 3      │ 14482  │ true │ 0     │
+│ 8       │ 'casadey-aromas'               │ 'en'   │ 1920  │ 3      │ 14437  │ true │ 0     │
+│ 9       │ 'tukumi'                       │ 'es'   │ 390   │ 2      │ 5533   │ true │ 0     │
+│ 10      │ 'tukumi'                       │ 'es'   │ 1920  │ 2      │ 16345  │ true │ 0     │
+│ 11      │ 'tukumi'                       │ 'en'   │ 1920  │ 2      │ 16378  │ true │ 0     │
+│ 12      │ 'brook-motors'                 │ 'es'   │ 390   │ 2      │ 4889   │ true │ 0     │
+│ 13      │ 'brook-motors'                 │ 'es'   │ 1920  │ 2      │ 14066  │ true │ 0     │
+│ 14      │ 'brook-motors'                 │ 'en'   │ 1920  │ 2      │ 14099  │ true │ 0     │
+│ 15      │ 'reserva-el-taficillo'         │ 'es'   │ 390   │ 0      │ 4108   │ true │ 0     │
+│ 16      │ 'reserva-el-taficillo'         │ 'es'   │ 1920  │ 0      │ 12635  │ true │ 0     │
+│ 17      │ 'reserva-el-taficillo'         │ 'en'   │ 1920  │ 0      │ 12668  │ true │ 0     │
+│ 18      │ 'matsu'                        │ 'es'   │ 390   │ 1      │ 6301   │ true │ 0     │
+│ 19      │ 'matsu'                        │ 'es'   │ 1920  │ 1      │ 19596  │ true │ 0     │
+│ 20      │ 'matsu'                        │ 'en'   │ 1920  │ 1      │ 19590  │ true │ 0     │
+│ 21      │ 'akasha-blends'                │ 'es'   │ 390   │ 2      │ 4646   │ true │ 0     │
+│ 22      │ 'akasha-blends'                │ 'es'   │ 1920  │ 2      │ 12989  │ true │ 0     │
+│ 23      │ 'akasha-blends'                │ 'en'   │ 1920  │ 2      │ 12983  │ true │ 0     │
+│ 24      │ 'sustainability-report-romar'  │ 'es'   │ 390   │ 2      │ 4727   │ true │ 0     │
+│ 25      │ 'sustainability-report-romar'  │ 'es'   │ 1920  │ 2      │ 13581  │ true │ 0     │
+│ 26      │ 'sustainability-report-romar'  │ 'en'   │ 1920  │ 2      │ 13614  │ true │ 0     │
+│ 27      │ 'bricks-house'                 │ 'es'   │ 390   │ 2      │ 5179   │ true │ 0     │
+│ 28      │ 'bricks-house'                 │ 'es'   │ 1920  │ 2      │ 15223  │ true │ 0     │
+│ 29      │ 'bricks-house'                 │ 'en'   │ 1920  │ 2      │ 15217  │ true │ 0     │
+│ 30      │ 'como-en-napoles'              │ 'es'   │ 390   │ 2      │ 4058   │ true │ 0     │
+│ 31      │ 'como-en-napoles'              │ 'es'   │ 1920  │ 2      │ 10757  │ true │ 0     │
+│ 32      │ 'como-en-napoles'              │ 'en'   │ 1920  │ 2      │ 10790  │ true │ 0     │
+└─────────┴────────────────────────────────┴────────┴───────┴────────┴────────┴──────┴───────┘
+es 390 ["","Akasha Blends es una marca enfocada en el bienestar, dedicad"]
+es 1920 ["","Akasha Blends es una marca enfocada en el bienestar, dedicad"]
+en 1920 ["","Akasha Blends is a wellness-focused brand dedicated to craft"]
+VERDE

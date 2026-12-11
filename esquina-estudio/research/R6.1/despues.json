@@ -1,0 +1,425 @@
+[
+ {
+  "slug": "la-nueva-estancia-veterinary",
+  "locale": "es",
+  "width": 390,
+  "blocks": 3,
+  "height": 4158,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "La Nueva Estancia es una veterinaria con más de 20 años de t",
+   ""
+  ]
+ },
+ {
+  "slug": "la-nueva-estancia-veterinary",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 3,
+  "height": 11703,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "La Nueva Estancia es una veterinaria con más de 20 años de t",
+   ""
+  ]
+ },
+ {
+  "slug": "la-nueva-estancia-veterinary",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 3,
+  "height": 11736,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "La Nueva Estancia is a veterinary clinic with over 20 years ",
+   ""
+  ]
+ },
+ {
+  "slug": "finer",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 6062,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Finer es una marca de indumentaria de diseño que entiende la"
+  ]
+ },
+ {
+  "slug": "finer",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 18525,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Finer es una marca de indumentaria de diseño que entiende la"
+  ]
+ },
+ {
+  "slug": "finer",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 18558,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Finer is a contemporary fashion brand that views clothing as"
+  ]
+ },
+ {
+  "slug": "casadey-aromas",
+  "locale": "es",
+  "width": 390,
+  "blocks": 3,
+  "height": 5499,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Casadey Aromas es una marca de fragancias para el hogar que ",
+   "Durante cinco meses, Esquina Estudio™ acompañó el crecimient"
+  ]
+ },
+ {
+  "slug": "casadey-aromas",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 3,
+  "height": 14482,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Casadey Aromas es una marca de fragancias para el hogar que ",
+   "Durante cinco meses, Esquina Estudio™ acompañó el crecimient"
+  ]
+ },
+ {
+  "slug": "casadey-aromas",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 3,
+  "height": 14437,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Casadey Aromas is a home fragrance brand built around the be",
+   "Over five months, Esquina Estudio™ supported the brand's gro"
+  ]
+ },
+ {
+  "slug": "tukumi",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 5533,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Tukumi es un concepto gastronómico contemporáneo que acerca "
+  ]
+ },
+ {
+  "slug": "tukumi",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 16345,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Tukumi es un concepto gastronómico contemporáneo que acerca "
+  ]
+ },
+ {
+  "slug": "tukumi",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 16378,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Tukumi is a contemporary Asian dining concept bringing a dis"
+  ]
+ },
+ {
+  "slug": "brook-motors",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 4889,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Brook Motors es un concesionario oficial de Jeep y RAM con m"
+  ]
+ },
+ {
+  "slug": "brook-motors",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 14066,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Brook Motors es un concesionario oficial de Jeep y RAM con m"
+  ]
+ },
+ {
+  "slug": "brook-motors",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 14099,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Brook Motors is a Jeep and RAM dealership with over fifteen "
+  ]
+ },
+ {
+  "slug": "reserva-el-taficillo",
+  "locale": "es",
+  "width": 390,
+  "blocks": 0,
+  "height": 4108,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": []
+ },
+ {
+  "slug": "reserva-el-taficillo",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 0,
+  "height": 12635,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": []
+ },
+ {
+  "slug": "reserva-el-taficillo",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 0,
+  "height": 12668,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": []
+ },
+ {
+  "slug": "matsu",
+  "locale": "es",
+  "width": 390,
+  "blocks": 1,
+  "height": 6301,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "Matsu es una nueva concesionaria de automóviles ubicada en T"
+  ]
+ },
+ {
+  "slug": "matsu",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 1,
+  "height": 19596,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "Matsu es una nueva concesionaria de automóviles ubicada en T"
+  ]
+ },
+ {
+  "slug": "matsu",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 1,
+  "height": 19590,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "Matsu is a new car dealership based in Tucumán, Argentina, r"
+  ]
+ },
+ {
+  "slug": "akasha-blends",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 4646,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Akasha Blends es una marca enfocada en el bienestar, dedicad"
+  ]
+ },
+ {
+  "slug": "akasha-blends",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 12989,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Akasha Blends es una marca enfocada en el bienestar, dedicad"
+  ]
+ },
+ {
+  "slug": "akasha-blends",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 12983,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Akasha Blends is a wellness-focused brand dedicated to craft"
+  ]
+ },
+ {
+  "slug": "sustainability-report-romar",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 4727,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "ROMAR es un grupo empresario argentino con presencia en los ",
+   ""
+  ]
+ },
+ {
+  "slug": "sustainability-report-romar",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 13581,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "ROMAR es un grupo empresario argentino con presencia en los ",
+   ""
+  ]
+ },
+ {
+  "slug": "sustainability-report-romar",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 13614,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "ROMAR is an Argentine business group with a strong presence ",
+   ""
+  ]
+ },
+ {
+  "slug": "bricks-house",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 5179,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Bricks House nace con la intención de acercar a Tucumán una "
+  ]
+ },
+ {
+  "slug": "bricks-house",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 15223,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Bricks House nace con la intención de acercar a Tucumán una "
+  ]
+ },
+ {
+  "slug": "bricks-house",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 15217,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Bricks House brings a fresh take on cocktail culture to Tucu"
+  ]
+ },
+ {
+  "slug": "como-en-napoles",
+  "locale": "es",
+  "width": 390,
+  "blocks": 2,
+  "height": 4058,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Como en Nápoles es una pizzería con cinco años de trayectori"
+  ]
+ },
+ {
+  "slug": "como-en-napoles",
+  "locale": "es",
+  "width": 1920,
+  "blocks": 2,
+  "height": 10757,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Como en Nápoles es una pizzería con cinco años de trayectori"
+  ]
+ },
+ {
+  "slug": "como-en-napoles",
+  "locale": "en",
+  "width": 1920,
+  "blocks": 2,
+  "height": 10790,
+  "ok": true,
+  "leaks": 0,
+  "paragraphs": [
+   "",
+   "Como en Nápoles is an established pizzeria that recently ope"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+
+> esquina-estudio@0.1.0 lint
+> eslint
+
+
+C:\EsquinaWeb\esquina-estudio\tools\bench\r6-1-verifica.mjs
+  54:27  warning  'paragraphs' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 1 problem (0 errors, 1 warning)
+

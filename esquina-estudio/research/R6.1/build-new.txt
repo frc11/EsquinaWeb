@@ -1,0 +1,47 @@
+
+> esquina-estudio@0.1.0 build
+> next build
+
+▲ Next.js 16.2.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 17.9s
+  Running TypeScript ...
+  Finished TypeScript in 4.0s ...
+  Collecting page data using 14 workers ...
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+  Generating static pages using 14 workers (0/22) ...
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+  Generating static pages using 14 workers (5/22) 
+The default export of @sanity/image-url has been deprecated. Use the named export `createImageUrlBuilder` instead.
+  Generating static pages using 14 workers (10/22) 
+  Generating static pages using 14 workers (16/22) 
+✓ Generating static pages using 14 workers (22/22) in 1978ms
+  Finalizing page optimization ...
+
+Route (app)                             Revalidate  Expire
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/contact
+├ ƒ /contact
+├ ○ /contact/success
+├ ○ /fun-gallery                                1m      1y
+├ ○ /services                                   1m      1y
+├ ƒ /studio/[[...tool]]
+├ ○ /team
+├ ○ /work                                       1m      1y
+└ ● /work/[slug]                                1m      1y
+  ├ /work/la-nueva-estancia-veterinary          1m      1y
+  ├ /work/finer                                 1m      1y
+  ├ /work/casadey-aromas                        1m      1y
+  └ [+8 more paths]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

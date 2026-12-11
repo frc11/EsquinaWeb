@@ -1,0 +1,307 @@
+PASS A0 /work/akasha-blends imágenes renderizadas = imágenes del contenido — API 14, DOM 14 en 20 muestras
+PASS A1 /work/akasha-blends img#0 (2400x1800, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/akasha-blends img#0 (2400x1800, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#0 (2400x1800, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 100.000%
+PASS A8 /work/akasha-blends img#0 (2400x1800, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/akasha-blends img#1 (5000x3750, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.398% · 20 muestras
+PASS A2 /work/akasha-blends img#1 (5000x3750, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#1 (5000x3750, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.603%
+PASS A8 /work/akasha-blends img#1 (5000x3750, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/akasha-blends img#2 (1200x900, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/akasha-blends img#2 (1200x900, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#2 (1200x900, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 100.000%
+PASS A8 /work/akasha-blends img#2 (1200x900, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/akasha-blends img#3 (6667x10000, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.002%) · pintada desvío 0.195% · 20 muestras
+PASS A2 /work/akasha-blends img#3 (6667x10000, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.002% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#3 (6667x10000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.807%
+PASS A8 /work/akasha-blends img#3 (6667x10000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#4 (6667x10000, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.002%) · pintada desvío 0.195% · 20 muestras
+PASS A2 /work/akasha-blends img#4 (6667x10000, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.002% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#4 (6667x10000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.807%
+PASS A8 /work/akasha-blends img#4 (6667x10000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#5 (10000x7500, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.398% · 20 muestras
+PASS A2 /work/akasha-blends img#5 (10000x7500, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#5 (10000x7500, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.603%
+PASS A8 /work/akasha-blends img#5 (10000x7500, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/akasha-blends img#6 (6667x10000, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.002%) · pintada desvío 0.195% · 20 muestras
+PASS A2 /work/akasha-blends img#6 (6667x10000, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.002% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#6 (6667x10000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.807%
+PASS A8 /work/akasha-blends img#6 (6667x10000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#7 (6667x10000, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.002%) · pintada desvío 0.195% · 20 muestras
+PASS A2 /work/akasha-blends img#7 (6667x10000, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.002% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#7 (6667x10000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.807%
+PASS A8 /work/akasha-blends img#7 (6667x10000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#8 (2500x1875, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/akasha-blends img#8 (2500x1875, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#8 (2500x1875, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 100.000%
+PASS A8 /work/akasha-blends img#8 (2500x1875, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/akasha-blends img#9 (3333x5000, half) proporción — foto 0.6666 · caja 0.6666..0.6666 (desvío 0.005%) · pintada desvío 0.210% · 20 muestras
+PASS A2 /work/akasha-blends img#9 (3333x5000, half) la proporción no se mueve — caja 0.6666..0.6666 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#9 (3333x5000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.794%
+PASS A8 /work/akasha-blends img#9 (3333x5000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#10 (3333x5000, half) proporción — foto 0.6666 · caja 0.6666..0.6666 (desvío 0.005%) · pintada desvío 0.210% · 20 muestras
+PASS A2 /work/akasha-blends img#10 (3333x5000, half) la proporción no se mueve — caja 0.6666..0.6666 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#10 (3333x5000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.794%
+PASS A8 /work/akasha-blends img#10 (3333x5000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#11 (4800x3600, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/akasha-blends img#11 (4800x3600, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#11 (4800x3600, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 100.000%
+PASS A8 /work/akasha-blends img#11 (4800x3600, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/akasha-blends img#12 (3333x5000, half) proporción — foto 0.6666 · caja 0.6666..0.6666 (desvío 0.005%) · pintada desvío 0.210% · 20 muestras
+PASS A2 /work/akasha-blends img#12 (3333x5000, half) la proporción no se mueve — caja 0.6666..0.6666 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#12 (3333x5000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.794%
+PASS A8 /work/akasha-blends img#12 (3333x5000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/akasha-blends img#13 (3333x5000, half) proporción — foto 0.6666 · caja 0.6666..0.6666 (desvío 0.005%) · pintada desvío 0.024% · 20 muestras
+PASS A2 /work/akasha-blends img#13 (3333x5000, half) la proporción no se mueve — caja 0.6666..0.6666 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/akasha-blends img#13 (3333x5000, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.972%
+PASS A8 /work/akasha-blends img#13 (3333x5000, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A5 /work/akasha-blends par#0 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/akasha-blends par#0 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/akasha-blends par#0 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#0 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/akasha-blends par#0 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/akasha-blends par#2 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/akasha-blends par#2 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/akasha-blends par#2 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#2 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/akasha-blends par#2 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/akasha-blends par#4 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/akasha-blends par#4 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/akasha-blends par#4 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#4 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/akasha-blends par#4 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/akasha-blends par#6 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/akasha-blends par#6 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/akasha-blends par#6 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/akasha-blends par#6 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/akasha-blends par#6 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A6 /work/akasha-blends sin scroll horizontal — scrollWidth − clientWidth máx 0 px en 20 muestras
+PASS A4 /work/akasha-blends ningún bloque más angosto que la columna — columna − bloque más angosto, máx 0.000 px en 20 muestras (12 bloques)
+PASS A11 /work/akasha-blends desde md, un solo ancho para todos los bloques — dispersión del borde izquierdo máx 0.000 px · del derecho máx 0.000 px en 16 muestras ≥768 · 12 bloques
+PASS A11b /work/akasha-blends debajo de md las imágenes van de borde a borde y el texto conserva su margen — 40 bloques de imagen: desvío máx de 0 / innerWidth 0.000 px · 8 de texto: desvío máx de sus bordes 0.000 px (margen 24.0 px) en 4 muestras <768
+INFO A11 /work/akasha-blends 390×720: bordes izq 0.0..24.0 · der 366.0..390.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 390×1080: bordes izq 0.0..24.0 · der 366.0..390.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 768×720: bordes izq 384.0..384.0 · der 720.0..720.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 768×1080: bordes izq 384.0..384.0 · der 720.0..720.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1024×720: bordes izq 384.0..384.0 · der 976.0..976.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1024×1080: bordes izq 384.0..384.0 · der 976.0..976.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1366×720: bordes izq 384.0..384.0 · der 1318.0..1318.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1366×1080: bordes izq 384.0..384.0 · der 1318.0..1318.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1920×720: bordes izq 384.0..384.0 · der 1872.0..1872.0 · 6 foto, 2 texto, 4 par
+INFO A11 /work/akasha-blends 1920×1080: bordes izq 384.0..384.0 · der 1872.0..1872.0 · 6 foto, 2 texto, 4 par
+INFO A9 /work/akasha-blends img#0: tope a Sanity w=2400 · pintada 1488 px ×2 = 2976 (original 2400) · tope no muerde
+INFO A9 /work/akasha-blends img#1: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 5000) · tope no muerde
+INFO A9 /work/akasha-blends img#2: tope a Sanity w=1200 · pintada 1488 px ×2 = 2976 (original 1200) · tope no muerde
+INFO A9 /work/akasha-blends img#3: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 6667) · tope no muerde
+INFO A9 /work/akasha-blends img#4: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 6667) · tope no muerde
+INFO A9 /work/akasha-blends img#5: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 10000) · tope no muerde
+INFO A9 /work/akasha-blends img#6: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 6667) · tope no muerde
+INFO A9 /work/akasha-blends img#7: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 6667) · tope no muerde
+INFO A9 /work/akasha-blends img#8: tope a Sanity w=2500 · pintada 1488 px ×2 = 2976 (original 2500) · tope no muerde
+INFO A9 /work/akasha-blends img#9: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 3333) · tope no muerde
+INFO A9 /work/akasha-blends img#10: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 3333) · tope no muerde
+INFO A9 /work/akasha-blends img#11: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 4800) · tope no muerde
+INFO A9 /work/akasha-blends img#12: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 3333) · tope no muerde
+INFO A9 /work/akasha-blends img#13: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 3333) · tope no muerde
+PASS A0 /work/tukumi imágenes renderizadas = imágenes del contenido — API 18, DOM 18 en 20 muestras
+PASS A1 /work/tukumi img#0 (4801x3600, single) proporción — foto 1.3336 · caja 1.3336..1.3337 (desvío 0.004%) · pintada desvío 0.377% · 20 muestras
+PASS A2 /work/tukumi img#0 (4801x3600, single) la proporción no se mueve — caja 1.3336..1.3337 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#0 (4801x3600, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.628%
+PASS A8 /work/tukumi img#0 (4801x3600, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/tukumi img#1 (1600x2400, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.000%) · pintada desvío 0.034% · 20 muestras
+PASS A2 /work/tukumi img#1 (1600x2400, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#1 (1600x2400, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.966%
+PASS A8 /work/tukumi img#1 (1600x2400, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#2 (1600x2400, half) proporción — foto 0.6667 · caja 0.6667..0.6667 (desvío 0.000%) · pintada desvío 0.034% · 20 muestras
+PASS A2 /work/tukumi img#2 (1600x2400, half) la proporción no se mueve — caja 0.6667..0.6667 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#2 (1600x2400, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.966%
+PASS A8 /work/tukumi img#2 (1600x2400, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#3 (2400x1800, single) proporción — foto 1.3333 · caja 1.3333..1.3333 (desvío 0.000%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/tukumi img#3 (2400x1800, single) la proporción no se mueve — caja 1.3333..1.3333 · dispersión 0.000% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#3 (2400x1800, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 100.000%
+PASS A8 /work/tukumi img#3 (2400x1800, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/tukumi img#4 (720x1084, half) proporción — foto 0.6642 · caja 0.6642..0.6642 (desvío 0.005%) · pintada desvío 0.127% · 20 muestras
+PASS A2 /work/tukumi img#4 (720x1084, half) la proporción no se mueve — caja 0.6642..0.6642 · dispersión 0.005% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#4 (720x1084, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.871%
+PASS A8 /work/tukumi img#4 (720x1084, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#5 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#5 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#5 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#5 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#6 (2401x1801, single) proporción — foto 1.3331 · caja 1.3332..1.3332 (desvío 0.003%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/tukumi img#6 (2401x1801, single) la proporción no se mueve — caja 1.3332..1.3332 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#6 (2401x1801, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.997%
+PASS A8 /work/tukumi img#6 (2401x1801, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/tukumi img#7 (2401x1801, single) proporción — foto 1.3331 · caja 1.3332..1.3332 (desvío 0.003%) · pintada desvío 0.412% · 20 muestras
+PASS A2 /work/tukumi img#7 (2401x1801, single) la proporción no se mueve — caja 1.3332..1.3332 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#7 (2401x1801, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.591%
+PASS A8 /work/tukumi img#7 (2401x1801, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/tukumi img#8 (4801x3600, single) proporción — foto 1.3336 · caja 1.3336..1.3337 (desvío 0.004%) · pintada desvío 0.377% · 20 muestras
+PASS A2 /work/tukumi img#8 (4801x3600, single) la proporción no se mueve — caja 1.3336..1.3337 · dispersión 0.004% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#8 (4801x3600, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.628%
+PASS A8 /work/tukumi img#8 (4801x3600, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/tukumi img#9 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#9 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#9 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#9 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#10 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#10 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#10 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#10 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#11 (2401x1801, single) proporción — foto 1.3331 · caja 1.3332..1.3332 (desvío 0.003%) · pintada desvío 0.000% · 20 muestras
+PASS A2 /work/tukumi img#11 (2401x1801, single) la proporción no se mueve — caja 1.3332..1.3332 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#11 (2401x1801, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.997%
+PASS A8 /work/tukumi img#11 (2401x1801, single) sizes — <img> nativo (GIF): sin sizes, no aplica
+PASS A1 /work/tukumi img#12 (1081x1621, half) proporción — foto 0.6669 · caja 0.6669..0.6669 (desvío 0.001%) · pintada desvío 0.169% · 20 muestras
+PASS A2 /work/tukumi img#12 (1081x1621, half) la proporción no se mueve — caja 0.6669..0.6669 · dispersión 0.001% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#12 (1081x1621, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.832%
+PASS A8 /work/tukumi img#12 (1081x1621, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#13 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#13 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#13 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#13 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#14 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#14 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#14 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#14 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#15 (2161x3241, half) proporción — foto 0.6668 · caja 0.6668..0.6668 (desvío 0.003%) · pintada desvío 0.185% · 20 muestras
+PASS A2 /work/tukumi img#15 (2161x3241, half) la proporción no se mueve — caja 0.6668..0.6668 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#15 (2161x3241, half) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.819%
+PASS A8 /work/tukumi img#15 (2161x3241, half) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 167.0 px)
+PASS A1 /work/tukumi img#16 (2401x1801, single) proporción — foto 1.3331 · caja 1.3332..1.3332 (desvío 0.003%) · pintada desvío 0.412% · 20 muestras
+PASS A2 /work/tukumi img#16 (2401x1801, single) la proporción no se mueve — caja 1.3332..1.3332 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#16 (2401x1801, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.591%
+PASS A8 /work/tukumi img#16 (2401x1801, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A1 /work/tukumi img#17 (4801x3601, single) proporción — foto 1.3332 · caja 1.3332..1.3333 (desvío 0.003%) · pintada desvío 0.405% · 20 muestras
+PASS A2 /work/tukumi img#17 (4801x3601, single) la proporción no se mueve — caja 1.3332..1.3333 · dispersión 0.003% entre 10 combinaciones × 2 idiomas
+PASS A3 /work/tukumi img#17 (4801x3601, single) sin recorte — object-fit:cover en 0/20 muestras · exceso de la pintada sobre su caja 0.000% · llenado mínimo 99.597%
+PASS A8 /work/tukumi img#17 (4801x3601, single) sizes = ancho pintado — declarado − pintado 0.00..0.00 px en 20 muestras (ancho pintado mín 336.0 px)
+PASS A5 /work/tukumi par#0 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/tukumi par#0 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/tukumi par#0 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#0 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/tukumi par#0 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/tukumi par#2 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/tukumi par#2 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/tukumi par#2 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#2 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/tukumi par#2 centrado vertical — |aire arriba − aire abajo| máx 0.016 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/tukumi par#4 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/tukumi par#4 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/tukumi par#4 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#4 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/tukumi par#4 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/tukumi par#6 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/tukumi par#6 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/tukumi par#6 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#6 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/tukumi par#6 centrado vertical — |aire arriba − aire abajo| máx 0.016 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A5 /work/tukumi par#8 mitades e imágenes iguales — |mitad izq − mitad der| máx 0.000 px · |imagen izq − imagen der| máx 0.000 px en 20 muestras (mitad típica 194.0 px)
+PASS A10 /work/tukumi par#8 sin aire horizontal — fila − (izq + der + 2) máx 0.000 px en 20 muestras
+INFO A10 /work/tukumi par#8 390×720: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 390×1080: fila 390.0 = izq 194.0 + der 194.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 768×720: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 768×1080: fila 336.0 = izq 167.0 + der 167.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1024×720: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1024×1080: fila 592.0 = izq 295.0 + der 295.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1366×720: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1366×1080: fila 934.0 = izq 466.0 + der 466.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1920×720: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+INFO A10 /work/tukumi par#8 1920×1080: fila 1488.0 = izq 743.0 + der 743.0 + 2 → aire 0.00 px
+PASS A7 /work/tukumi par#8 centrado vertical — |aire arriba − aire abajo| máx 0.000 px · |alto de fila − alto de la más alta| máx 0.000 px
+PASS A6 /work/tukumi sin scroll horizontal — scrollWidth − clientWidth máx 0 px en 20 muestras
+PASS A4 /work/tukumi ningún bloque más angosto que la columna — columna − bloque más angosto, máx 0.000 px en 20 muestras (15 bloques)
+PASS A11 /work/tukumi desde md, un solo ancho para todos los bloques — dispersión del borde izquierdo máx 0.000 px · del derecho máx 0.000 px en 16 muestras ≥768 · 15 bloques
+PASS A11b /work/tukumi debajo de md las imágenes van de borde a borde y el texto conserva su margen — 52 bloques de imagen: desvío máx de 0 / innerWidth 0.000 px · 8 de texto: desvío máx de sus bordes 0.000 px (margen 24.0 px) en 4 muestras <768
+INFO A11 /work/tukumi 390×720: bordes izq 0.0..24.0 · der 366.0..390.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 390×1080: bordes izq 0.0..24.0 · der 366.0..390.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 768×720: bordes izq 384.0..384.0 · der 720.0..720.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 768×1080: bordes izq 384.0..384.0 · der 720.0..720.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1024×720: bordes izq 384.0..384.0 · der 976.0..976.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1024×1080: bordes izq 384.0..384.0 · der 976.0..976.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1366×720: bordes izq 384.0..384.0 · der 1318.0..1318.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1366×1080: bordes izq 384.0..384.0 · der 1318.0..1318.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1920×720: bordes izq 384.0..384.0 · der 1872.0..1872.0 · 8 foto, 2 texto, 5 par
+INFO A11 /work/tukumi 1920×1080: bordes izq 384.0..384.0 · der 1872.0..1872.0 · 8 foto, 2 texto, 5 par
+INFO A9 /work/tukumi img#0: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 4801) · tope no muerde
+INFO A9 /work/tukumi img#1: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 1600) · tope no muerde
+INFO A9 /work/tukumi img#2: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 1600) · tope no muerde
+INFO A9 /work/tukumi img#3: tope a Sanity w=2400 · pintada 1488 px ×2 = 2976 (original 2400) · tope no muerde
+INFO A9 /work/tukumi img#4: tope a Sanity w=720 · pintada 743 px ×2 = 1486 (original 720) · tope no muerde
+INFO A9 /work/tukumi img#5: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#6: tope a Sanity w=2401 · pintada 1488 px ×2 = 2976 (original 2401) · tope no muerde
+INFO A9 /work/tukumi img#7: tope a Sanity w=2401 · pintada 1488 px ×2 = 2976 (original 2401) · tope no muerde
+INFO A9 /work/tukumi img#8: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 4801) · tope no muerde
+INFO A9 /work/tukumi img#9: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#10: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#11: tope a Sanity w=2401 · pintada 1488 px ×2 = 2976 (original 2401) · tope no muerde
+INFO A9 /work/tukumi img#12: tope a Sanity w=1081 · pintada 743 px ×2 = 1486 (original 1081) · tope no muerde
+INFO A9 /work/tukumi img#13: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#14: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#15: tope a Sanity w=1486 · pintada 743 px ×2 = 1486 (original 2161) · tope no muerde
+INFO A9 /work/tukumi img#16: tope a Sanity w=2401 · pintada 1488 px ×2 = 2976 (original 2401) · tope no muerde
+INFO A9 /work/tukumi img#17: tope a Sanity w=2976 · pintada 1488 px ×2 = 2976 (original 4801) · tope no muerde

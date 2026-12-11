@@ -60,8 +60,12 @@ export function projectText(
 }
 
 /** Un párrafo de Portable Text. Los bloques de imagen no son esto. */
-function isTextBlock(block: ProjectContentBlock | undefined): boolean {
-  return Boolean(block) && (block as { _type?: string })._type === "block";
+function isTextBlock(block: unknown): boolean {
+  return (
+    typeof block === "object" &&
+    block !== null &&
+    (block as { _type?: unknown })._type === "block"
+  );
 }
 
 /**
@@ -70,7 +74,9 @@ function isTextBlock(block: ProjectContentBlock | undefined): boolean {
  * muestra el inglés y no un renglón vacío. Es el mismo criterio que `filled`
  * aplica a las casillas de una línea.
  */
-function hasText(block: ProjectContentBlock): boolean {
+function hasText(block: unknown): boolean {
+  if (typeof block !== "object" || block === null) return false;
+
   const children = (block as { children?: unknown }).children;
 
   if (!Array.isArray(children)) return false;
@@ -82,7 +88,19 @@ function hasText(block: ProjectContentBlock): boolean {
 }
 
 /**
- * # El cuerpo del proyecto en castellano (M6/F3)
+ * Cuántos párrafos con texto hay en un array de bloques mezclados. Es la
+ * cuenta del aviso del Studio (`schemas/project.ts`) y usa **la misma**
+ * definición de «con texto» que el emparejamiento de `projectContent`: una
+ * sola regla, no dos copias.
+ */
+export function countTextParagraphs(blocks: unknown): number {
+  if (!Array.isArray(blocks)) return 0;
+
+  return blocks.filter((block) => isTextBlock(block) && hasText(block)).length;
+}
+
+/**
+ * # El cuerpo del proyecto en castellano (M6/F3, corregido en R6.1)
  *
  * `content` es un array de **bloques mezclados**: párrafos de texto conviviendo
  * con bloques de imagen (`mediaItem`, `dualMedia`) en un orden dado. Ese orden
@@ -100,17 +118,28 @@ function hasText(block: ProjectContentBlock): boolean {
  * en su lugar original**. Hay una sola composición y una sola copia de cada
  * imagen.
  *
- * ## La regla de correspondencia: por posición entre los bloques de texto
+ * ## La regla de correspondencia: los párrafos con texto, en orden
  *
- * Se numeran los bloques `_type === "block"` de `content` —los de imagen **no
- * cuentan**— y se emparejan con los de `contentEs` en el mismo orden: el 1.º
- * con el 1.º, el 2.º con el 2.º.
+ * Se toman los bloques `_type === "block"` **con texto** de `content` —los de
+ * imagen no cuentan, y **los párrafos en blanco tampoco**— y se emparejan con los
+ * bloques con texto de `contentEs` en el mismo orden: el 1.º con el 1.º, el 2.º
+ * con el 2.º. «En blanco» es lo que dice `hasText`, en ambos lados.
  *
  * ```
- *   content:    [ texto A ] [ imagen ] [ imagen ] [ texto B ]
- *                    │                                 │
- *   contentEs:  [ texto A' ]                      [ texto B' ]
+ *   content:    [ texto A ] [ imagen ] [ en blanco ] [ texto B ]
+ *                    │                                    │
+ *   contentEs:  [ texto A' ]                         [ texto B' ]
  * ```
+ *
+ * Por qué los blancos no cuentan: un párrafo vacío en `content` (las editoras lo
+ * usan de espaciador) corría la numeración y el 1.º castellano caía sobre el
+ * blanco, dejando el párrafo inglés real sin pareja: se veía el castellano y
+ * después el inglés. Es un arreglo de código, no de contenido: nadie debería tener
+ * que saber que una línea vacía rompe la traducción.
+ *
+ * Los blancos **ingleses se siguen renderizando tal cual**, en los dos idiomas
+ * (pueden ser espaciado deliberado y quitarlos movería el diseño); los blancos
+ * castellanos se ignoran.
  *
  * Las otras dos formas posibles se descartaron, y conviene dejar escrito por
  * qué:
@@ -133,8 +162,8 @@ function hasText(block: ProjectContentBlock): boolean {
  *   composición la declara `content`, y un párrafo de más no tiene dónde caer
  *   sin mover una imagen. No es silencioso: el schema emite un **aviso** en el
  *   Studio diciendo cuántos sobran y que no se van a ver.
- * - Un párrafo castellano **en blanco** cuenta como ausente y cae al inglés,
- *   igual que una casilla vacía en `projectText`.
+ * - Un párrafo castellano **en blanco** no existe a efectos de la cuenta, igual
+ *   que una casilla vacía en `projectText`.
  *
  * ## Dos detalles de implementación
  *
@@ -154,19 +183,21 @@ export function projectContent(
 
   if (locale !== "es") return english;
 
-  const spanish = (project.contentEs ?? []).filter(isTextBlock);
+  const spanish = (project.contentEs ?? []).filter(
+    (block) => isTextBlock(block) && hasText(block),
+  );
 
   if (spanish.length === 0) return english;
 
   let nth = 0;
 
   return english.map((block) => {
-    if (!isTextBlock(block)) return block;
+    if (!isTextBlock(block) || !hasText(block)) return block;
 
     const replacement = spanish[nth];
     nth += 1;
 
-    if (!replacement || !hasText(replacement)) return block;
+    if (!replacement) return block;
 
     return block._key ? { ...replacement, _key: block._key } : replacement;
   });
