@@ -1,0 +1,10 @@
+FAIL D1 / 390×844 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+FAIL D1 / 1920×1080 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+FAIL D1 /work 390×844 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+FAIL D1 /work 1920×1080 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+FAIL D1 /team 390×844 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+FAIL D1 /team 1920×1080 con oscurecido forzado, el fondo sigue siendo el off-white — píxel rgb(36,36,36) · esperado rgb(243,243,243) ±3 · color-scheme: normal | meta: ninguna
+PASS D2 /studio no declara color-scheme (tiene su propio tema) — meta color-scheme: null
+PASS S alcance de archivos — 8 archivos cambiados contra main, 0 fuera de lo permitido
+
+2/8 aserciones en verde, 6 en rojo

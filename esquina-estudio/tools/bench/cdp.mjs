@@ -42,7 +42,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
  * El puerto se pide en 0 y se lee del `DevToolsActivePort` que Chrome escribe en
  * su perfil: pedir un puerto fijo es lo que hace que dos corridas se pisen.
  */
-export async function launchChrome() {
+export async function launchChrome({ extraArgs = [] } = {}) {
   const chrome = findChrome();
   const profile = mkdtempSync(join(tmpdir(), "esquina-bench-"));
 
@@ -61,6 +61,7 @@ export async function launchChrome() {
       "--disable-features=TranslateUI,MediaRouter",
       "--force-device-scale-factor=1",
       "--mute-audio",
+      ...extraArgs,
       "about:blank",
     ],
     { stdio: ["ignore", "pipe", "pipe"], windowsHide: true },

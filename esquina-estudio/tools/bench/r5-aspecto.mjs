@@ -39,6 +39,8 @@ import { startServer } from "./server.mjs";
 
 // R5_ROUTES="pepe" acota la corrida a una ruta (para pruebas rápidas); sin ella, las tres.
 const ROUTES = process.env.R5_ROUTES?.split(",") ?? ["akasha-blends", "pepe", "tukumi"];
+// R6_ONLY="dark,work" acota la corrida a grupos de aserciones; sin ella, todos.
+const ONLY = process.env.R6_ONLY?.split(",") ?? null;
 const LOCALES = ["en", "es"];
 const WIDTHS = [390, 768, 1024, 1366, 1920];
 const HEIGHTS = [720, 1080];
@@ -48,11 +50,12 @@ const PAIR_GAP_PX = 2;
 const EDGE_TOL_PX = 1;
 
 // Alcance permitido de la tanda R5 (rutas desde la raíz del repositorio).
+// R6: solo src/, tools/bench/, research/ y docs/.
 const ALLOWED_SCOPE = [
-  /^esquina-estudio\/src\/components\/ui\/ProjectContentRenderer\.tsx$/,
+  /^esquina-estudio\/src\//,
   /^esquina-estudio\/tools\/bench\//,
   /^esquina-estudio\/research\//,
-  /^esquina-estudio\/docs\/bitacora\.md$/,
+  /^esquina-estudio\/docs\//,
 ];
 
 const results = [];
@@ -318,16 +321,62 @@ function checkScope() {
     `${changed.length} archivos cambiados contra main, ${outside.length} fuera de lo permitido${outside.length ? `: ${outside.join(", ")}` : ""}`);
 }
 
+/* ── R6/F1: el sitio no cambia con el modo oscuro del navegador ───────── */
+// Chrome con `WebContentsForceDark` oscurece el sitio si nadie declara su esquema
+// de color. Se muestrea un píxel de fondo (a 2 px del borde, a media altura: es
+// el gutter, sin contenido) leyendo la captura desde un canvas de la propia página.
+async function samplePixel(page, x, y) {
+  const png = await page.screenshot();
+  return page.evaluate(`new Promise((resolve) => {
+    const img = new Image();
+    img.onload = () => {
+      const c = document.createElement("canvas"); c.width = img.width; c.height = img.height;
+      const g = c.getContext("2d"); g.drawImage(img, 0, 0);
+      resolve(Array.from(g.getImageData(${x}, ${y}, 1, 1).data).slice(0, 3));
+    };
+    img.src = "data:image/png;base64,${png}";
+  })`);
+}
+
+async function checkDarkMode(server) {
+  const client = await launchChrome({ extraArgs: ["--enable-features=WebContentsForceDark"] });
+  try {
+    for (const route of ["/", "/work", "/team"]) {
+      for (const [w, h] of [[390, 844], [1920, 1080]]) {
+        const page = await openPage(client, { width: w, height: h, locale: "en" });
+        await page.goto(`${server.origin}${route}`, { settleMs: 600 });
+        const px = await samplePixel(page, 2, Math.round(h / 2));
+        const scheme = await page.evaluate(
+          `getComputedStyle(document.documentElement).colorScheme + " | meta: " + (document.querySelector('meta[name="color-scheme"]')?.content ?? "ninguna")`);
+        const ok = px.every((v) => Math.abs(v - 0xf3) <= 3);
+        check("D1", `${route} ${w}×${h} con oscurecido forzado, el fondo sigue siendo el off-white`, ok,
+          `píxel rgb(${px.join(",")}) · esperado rgb(243,243,243) ±3 · color-scheme: ${scheme}`);
+        await page.close();
+      }
+    }
+    const studio = await openPage(client, { width: 1366, height: 800, locale: "en" });
+    await studio.goto(`${server.origin}/studio`, { settleMs: 300 });
+    const meta = await studio.evaluate(`document.querySelector('meta[name="color-scheme"]')?.content ?? null`);
+    check("D2", "/studio no declara color-scheme (tiene su propio tema)", meta === null, `meta color-scheme: ${meta}`);
+    await studio.close();
+  } finally {
+    await client.close();
+  }
+}
+
 /* ── Corrida ────────────────────────────────────────────────────────── */
 const detail = {};
 const server = await startServer();
 const client = await launchChrome();
 try {
-  for (const slug of ROUTES) {
-    const data = await measureRoute(client, server, slug);
-    detail[slug] = data;
-    assertRoute(slug, data);
+  if (!ONLY || ONLY.includes("work")) {
+    for (const slug of ROUTES) {
+      const data = await measureRoute(client, server, slug);
+      detail[slug] = data;
+      assertRoute(slug, data);
+    }
   }
+  if (!ONLY || ONLY.includes("dark")) await checkDarkMode(server);
 } finally {
   await client.close();
   server.stop();

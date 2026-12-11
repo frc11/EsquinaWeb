@@ -19,6 +19,16 @@
   --font-body: var(--font-manrope), sans-serif;
 }
 
+/*
+  El sitio público es solo claro (R6/F1): la misma declaración que el
+  `<meta name="color-scheme">` del layout de `(site)`, para el motor que lee la
+  hoja y no la metaetiqueta. Se engancha a la raíz con `:has()` y no con
+  `:root` a secas para no alcanzar a `/studio`, que trae su tema oscuro.
+*/
+html:has([data-site-scope]) {
+  color-scheme: only light;
+}
+
 body[data-custom-cursor="true"],
 body[data-custom-cursor="true"] * {
   cursor: none !important;

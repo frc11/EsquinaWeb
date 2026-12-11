@@ -1,9 +1,21 @@
+import type { Viewport } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import PageTransitionShell from "@/components/layout/PageTransitionShell";
 import RouteTransitionProvider from "@/components/layout/RouteTransitionProvider";
 import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
 import BackToTop from "@/components/ui/BackToTop";
+
+/**
+ * El sitio público tiene una sola paleta y no se adapta al modo oscuro del
+ * navegador (R6/F1). Sin esta declaración, el «auto dark mode» de Chrome oscurece
+ * los fondos claros y le pone cajas grises a los logos. Va acá y no en el layout
+ * raíz porque el Studio de Sanity (`/studio`) tiene su propio tema oscuro. La
+ * regla de CSS gemela está en `globals.css` y cuelga de `data-site-scope`.
+ */
+export const viewport: Viewport = {
+  colorScheme: "only light",
+};
 
 export default function SiteLayout({
   children,
@@ -15,7 +27,7 @@ export default function SiteLayout({
       <RouteTransitionProvider>
         <Navbar />
         <PageTransitionShell>
-          <main className="pt-[var(--header-height)]">{children}</main>
+          <main data-site-scope className="pt-[var(--header-height)]">{children}</main>
           <Footer />
         </PageTransitionShell>
         {/*
