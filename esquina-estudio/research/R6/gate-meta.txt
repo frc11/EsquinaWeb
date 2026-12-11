@@ -1,0 +1,268 @@
+PASS M1 /work/la-nueva-estancia-veterinary en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary en 390 (apilado) «ESTANCIA» cabe en el ancho — borde derecho 190.1 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/la-nueva-estancia-veterinary en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary en 1024 «ESTANCIA» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/la-nueva-estancia-veterinary en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary en 1366 «ESTANCIA» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/la-nueva-estancia-veterinary en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary en 1920 «ESTANCIA» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/la-nueva-estancia-veterinary es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary es 390 (apilado) «Veterinaria» cabe en el ancho — borde derecho 301.5 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/la-nueva-estancia-veterinary es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary es 1024 «Veterinaria» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/la-nueva-estancia-veterinary es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary es 1366 «Veterinaria» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/la-nueva-estancia-veterinary es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/la-nueva-estancia-veterinary es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/la-nueva-estancia-veterinary es 1920 «Veterinaria» no llega a la columna de contenido — borde derecho de la palabra 214.1 · columna de contenido 384.0 → 169.9 px
+PASS M1 /work/finer en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer en 390 (apilado) «FINER» cabe en el ancho — borde derecho 71.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/finer en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer en 1024 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/finer en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer en 1366 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/finer en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer en 1920 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/finer es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer es 390 (apilado) «FINER» cabe en el ancho — borde derecho 71.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/finer es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer es 1024 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/finer es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer es 1366 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/finer es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/finer es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/finer es 1920 «FINER» no llega a la columna de contenido — borde derecho de la palabra 95.0 · columna de contenido 384.0 → 289.0 px
+PASS M1 /work/casadey-aromas en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas en 390 (apilado) «CASADEY» cabe en el ancho — borde derecho 177.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/casadey-aromas en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas en 1024 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/casadey-aromas en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas en 1366 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/casadey-aromas en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas en 1920 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/casadey-aromas es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas es 390 (apilado) «CASADEY» cabe en el ancho — borde derecho 177.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/casadey-aromas es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas es 1024 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/casadey-aromas es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas es 1366 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/casadey-aromas es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/casadey-aromas es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/casadey-aromas es 1920 «CASADEY» no llega a la columna de contenido — borde derecho de la palabra 201.0 · columna de contenido 384.0 → 183.0 px
+PASS M1 /work/tukumi en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi en 390 (apilado) «TUKUMI» cabe en el ancho — borde derecho 89.1 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/tukumi en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi en 1024 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/tukumi en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi en 1366 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/tukumi en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi en 1920 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/tukumi es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi es 390 (apilado) «TUKUMI» cabe en el ancho — borde derecho 89.1 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/tukumi es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi es 1024 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/tukumi es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi es 1366 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/tukumi es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/tukumi es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/tukumi es 1920 «TUKUMI» no llega a la columna de contenido — borde derecho de la palabra 113.1 · columna de contenido 384.0 → 270.9 px
+PASS M1 /work/brook-motors en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors en 390 (apilado) «MOTORS» cabe en el ancho — borde derecho 157.9 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/brook-motors en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors en 1024 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/brook-motors en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors en 1366 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/brook-motors en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors en 1920 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/brook-motors es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors es 390 (apilado) «MOTORS» cabe en el ancho — borde derecho 157.9 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/brook-motors es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors es 1024 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/brook-motors es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors es 1366 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/brook-motors es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/brook-motors es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/brook-motors es 1920 «MOTORS» no llega a la columna de contenido — borde derecho de la palabra 181.9 · columna de contenido 384.0 → 202.1 px
+PASS M1 /work/reserva-el-taficillo en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo en 390 (apilado) «TAFICILLO» cabe en el ancho — borde derecho 206.4 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/reserva-el-taficillo en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo en 1024 «TAFICILLO» no llega a la columna de contenido — borde derecho de la palabra 230.4 · columna de contenido 384.0 → 153.6 px
+PASS M1 /work/reserva-el-taficillo en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo en 1366 «TAFICILLO» no llega a la columna de contenido — borde derecho de la palabra 230.4 · columna de contenido 384.0 → 153.6 px
+PASS M1 /work/reserva-el-taficillo en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo en 1920 «TAFICILLO» no llega a la columna de contenido — borde derecho de la palabra 230.4 · columna de contenido 384.0 → 153.6 px
+PASS M1 /work/reserva-el-taficillo es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo es 390 (apilado) «TAFICILL» cabe en el ancho — borde derecho 194.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/reserva-el-taficillo es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo es 1024 «TAFICILL» no llega a la columna de contenido — borde derecho de la palabra 218.0 · columna de contenido 384.0 → 166.0 px
+PASS M1 /work/reserva-el-taficillo es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo es 1366 «TAFICILL» no llega a la columna de contenido — borde derecho de la palabra 218.0 · columna de contenido 384.0 → 166.0 px
+PASS M1 /work/reserva-el-taficillo es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/reserva-el-taficillo es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/reserva-el-taficillo es 1920 «TAFICILL» no llega a la columna de contenido — borde derecho de la palabra 218.0 · columna de contenido 384.0 → 166.0 px
+PASS M1 /work/matsu en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu en 390 (apilado) «MATSU» cabe en el ancho — borde derecho 82.7 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/matsu en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu en 1024 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/matsu en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu en 1366 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/matsu en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu en 1920 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/matsu es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu es 390 (apilado) «MATSU» cabe en el ancho — borde derecho 82.7 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/matsu es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu es 1024 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/matsu es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu es 1366 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/matsu es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/matsu es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/matsu es 1920 «MATSU» no llega a la columna de contenido — borde derecho de la palabra 106.7 · columna de contenido 384.0 → 277.3 px
+PASS M1 /work/akasha-blends en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends en 390 (apilado) «AKASHA» cabe en el ancho — borde derecho 160.7 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/akasha-blends en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends en 1024 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/akasha-blends en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends en 1366 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/akasha-blends en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends en 1920 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/akasha-blends es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends es 390 (apilado) «AKASHA» cabe en el ancho — borde derecho 160.7 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/akasha-blends es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends es 1024 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/akasha-blends es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends es 1366 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/akasha-blends es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/akasha-blends es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/akasha-blends es 1920 «AKASHA» no llega a la columna de contenido — borde derecho de la palabra 184.7 · columna de contenido 384.0 → 199.3 px
+PASS M1 /work/sustainability-report-romar en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar en 390 (apilado) «SUSTAINABILITY» cabe en el ancho — borde derecho 222.9 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/sustainability-report-romar en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar en 1024 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 246.9 · columna de contenido 384.0 → 137.1 px
+PASS M1 /work/sustainability-report-romar en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar en 1366 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 246.9 · columna de contenido 384.0 → 137.1 px
+PASS M1 /work/sustainability-report-romar en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar en 1920 «SUSTAINABILITY» no llega a la columna de contenido — borde derecho de la palabra 246.9 · columna de contenido 384.0 → 137.1 px
+PASS M1 /work/sustainability-report-romar es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar es 390 (apilado) «Sustentabilidad» cabe en el ancho — borde derecho 281.0 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/sustainability-report-romar es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar es 1024 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 200.1 · columna de contenido 384.0 → 183.9 px
+PASS M1 /work/sustainability-report-romar es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar es 1366 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 200.1 · columna de contenido 384.0 → 183.9 px
+PASS M1 /work/sustainability-report-romar es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/sustainability-report-romar es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/sustainability-report-romar es 1920 «Sustentabilidad» no llega a la columna de contenido — borde derecho de la palabra 200.1 · columna de contenido 384.0 → 183.9 px
+PASS M1 /work/bricks-house en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house en 390 (apilado) «BRICKS» cabe en el ancho — borde derecho 146.2 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/bricks-house en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house en 1024 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/bricks-house en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house en 1366 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/bricks-house en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house en 1920 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/bricks-house es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house es 390 (apilado) «BRICKS» cabe en el ancho — borde derecho 146.2 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/bricks-house es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house es 1024 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/bricks-house es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house es 1366 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/bricks-house es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/bricks-house es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/bricks-house es 1920 «BRICKS» no llega a la columna de contenido — borde derecho de la palabra 170.2 · columna de contenido 384.0 → 213.8 px
+PASS M1 /work/como-en-napoles en 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles en 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles en 390 (apilado) «NÁPOLES» cabe en el ancho — borde derecho 182.8 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/como-en-napoles en 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles en 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles en 1024 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+PASS M1 /work/como-en-napoles en 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles en 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles en 1366 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+PASS M1 /work/como-en-napoles en 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles en 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles en 1920 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+PASS M1 /work/como-en-napoles es 390 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles es 390 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles es 390 (apilado) «NÁPOLES» cabe en el ancho — borde derecho 182.8 de 390 (gutter 24) · scrollW 390
+PASS M1 /work/como-en-napoles es 1024 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles es 1024 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles es 1024 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+PASS M1 /work/como-en-napoles es 1366 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles es 1366 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles es 1366 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+PASS M1 /work/como-en-napoles es 1920 título primero, h1 único, negrita, mayúsculas, misma escala — H1>P>P>P · 17px/27.625px peso 700 · resto 17px/27.625px
+PASS M2 /work/como-en-napoles es 1920 un renglón de aire entre grupos — aire 27.63 / 27.63 / 27.63 px · interlineado 27.63 px
+PASS M3 /work/como-en-napoles es 1920 «NÁPOLES» no llega a la columna de contenido — borde derecho de la palabra 206.8 · columna de contenido 384.0 → 177.2 px
+INFO M3 88 muestras · distancia mínima 137.1 px (/work/sustainability-report-romar en 1024, «SUSTAINABILITY»)
+FAIL S alcance de archivos — 25 archivos cambiados contra main, 1 fuera de lo permitido: esquina-estudio/CLAUDE.md
+
+264/265 aserciones en verde, 1 en rojo

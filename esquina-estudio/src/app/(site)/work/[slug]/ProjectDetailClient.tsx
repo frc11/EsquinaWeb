@@ -60,17 +60,28 @@ export default function ProjectDetailClient({
         {/* El aside ya iba arriba del contenido en una columna debajo de `md`
             (`flex-col`): lo que faltaba era la escala. */}
         <div className="w-full md:w-[240px] flex-shrink-0 md:sticky md:top-48 self-start flex flex-col">
-          <div className="font-body text-[17px] uppercase leading-relaxed text-off-black space-y-1">
+          {/*
+              El título abre la columna de datos (R6/F2), en negrita y a la escala
+              del resto: antes era un título de display de 26/40 px debajo de los
+              datos, y una palabra larga («SUSTENTABILIDAD») llegaba a las
+              imágenes. Cada grupo se separa del siguiente por **un renglón**
+              (`1lh`): es lo que miden las clientas en su mockup (77 px entre
+              grupos contra 39 de interlineado, o sea el interlineado de más), y
+              dentro de un grupo no hay aire extra.
+          */}
+          <div
+            data-project-meta
+            className="flex flex-col gap-[1lh] font-body text-[17px] uppercase leading-relaxed text-off-black"
+          >
+            <h1 data-project-title className="font-bold">
+              {projectText(project, locale, "title")}
+            </h1>
             <p>{projectText(project, locale, "category")}</p>
             <p>{projectText(project, locale, "services")}</p>
             <p>{project.year}</p>
           </div>
 
-          <h1 className="mt-10 font-display text-[26px] uppercase leading-[1.05] tracking-tight text-off-black md:mt-24 md:text-[40px]">
-            {projectText(project, locale, "title")}
-          </h1>
-
-          {/* Cuelga del título, con la escala y el gris de los links
+          {/* Cuelga del bloque de datos, con la escala y el gris de los links
               secundarios de la navegación de abajo: es una salida a mano, no un
               elemento que compita con el proyecto. */}
           {cameFromGallery && (
@@ -85,6 +96,7 @@ export default function ProjectDetailClient({
 
         {/* RIGHT COLUMN — Main Content Area (slide-up only here, not on the sticky ancestor) */}
         <motion.div
+          data-project-content
           className="flex-1 w-full"
           initial={{ opacity: 0, y: 20 }}
           animate={
