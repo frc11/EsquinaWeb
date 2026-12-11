@@ -128,21 +128,18 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       </div>
 
       {/*
-        El texto del overlay, **siempre visible**, debajo de la portada (§3.2 de
-        M1: el hover no existe en touch). Mismo contenido y mismo orden que el
-        overlay; lo que cambia es la escala —15 px en vez de 17— y el aire, que
-        acá es de lectura corrida y no de composición sobre una portada. El año
-        comparte renglón con el número, que es donde queda sin pedir una línea
-        propia.
+        Debajo de `lg` la tarjeta muestra solo el título y el año, en un renglón
+        (R6/F4a, `docs/archivo/mockups/r6-mob-01-card-y-fotos.jpg`): el número, la
+        categoría y los servicios se fueron de este bloque. El año va tal como lo
+        escribieron las editoras, sin darle formato. El overlay de escritorio, de
+        `lg` para arriba, no se tocó.
       */}
-      <div className="mt-3 font-body text-[15px] uppercase leading-[1.25] text-off-black lg:hidden">
-        <p className="flex items-baseline justify-between gap-3">
-          <span>{project.projectNumber}</span>
-          <span>{project.year}</span>
-        </p>
-        <h2 className="mt-2 font-medium">{title}</h2>
-        <p className="mt-1">{category}</p>
-        <p className="mt-1">{services}</p>
+      <div
+        data-card-mobile
+        className="mt-3 flex items-baseline justify-between gap-3 font-body text-[15px] uppercase leading-[1.25] text-off-black lg:hidden"
+      >
+        <h2 className="min-w-0">{title}</h2>
+        <span className="shrink-0">{project.year}</span>
       </div>
     </Link>
   );

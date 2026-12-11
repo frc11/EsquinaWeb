@@ -32,7 +32,9 @@ import ImageLoadIndicator, {
   `sizes` describe el ancho de la imagen PINTADA, que es el de su hueco. La
   geometría de la columna es la de `ProjectDetailClient`: debajo de 768 mide
   `100vw − 48` (`px-6` por lado); de 768 para arriba le restan los dos gutters
-  de 48 (`px-12`), el aside de 240 y el gap de 96 → `100vw − 432`. Si esas
+  de 48 (`px-12`), el aside de 240 y el gap de 96 → `100vw − 432`. Debajo de 768
+  el bloque sale de los `px-6` (R6/F4b, `BLEED`) y mide el viewport entero:
+  `100vw`, sin restar nada. Si esas
   clases cambian, estos números cambian. El par la parte en dos con 2 px de aire.
   Un navegador que no entienda la expresión cae a `100vw`, que es pedir de más:
   nunca estirar. Los términos van dentro de `calc()` por la nota de `sizes` de
@@ -46,7 +48,17 @@ import ImageLoadIndicator, {
 type MediaSlot = "single" | "half";
 
 const MOBILE_QUERY = "(max-width: 767.98px)";
-const ROW_INSET = { mobile: 48, desktop: 432 } as const;
+const ROW_INSET = { mobile: 0, desktop: 432 } as const;
+
+/*
+  A todo el ancho en teléfono (R6/F4b): debajo de `md` cada bloque de imagen,
+  GIF, video o par se sale de los `px-6` de la columna y mide el viewport entero,
+  de borde a borde. El texto conserva sus márgenes, y los epígrafes también
+  (`max-md:px-6`). De `md` para arriba nada cambia: mismo borde que el texto.
+  `-mx-6` solo no alcanza —con `w-full` el bloque se correría 24 px a la izquierda
+  sin crecer—, por eso el ancho se declara: la columna más los dos márgenes.
+*/
+const BLEED = "w-full max-md:-mx-6 max-md:w-[calc(100%+48px)]";
 const PAIR_GAP = 2;
 
 interface AssetDimensions {
@@ -218,7 +230,7 @@ function SingleMedia({ block }: { block: any }) {
 
     if (isEmbed) {
       return (
-        <figure className="w-full mb-[2px] relative bg-gray-brand/10">
+        <figure className={`relative mb-[2px] bg-gray-brand/10 ${BLEED}`}>
           <div className="relative w-full aspect-video overflow-hidden">
             <iframe
               src={video}
@@ -229,7 +241,7 @@ function SingleMedia({ block }: { block: any }) {
             />
           </div>
           {caption && (
-            <figcaption className="mt-2 text-[13px] text-gray-brand font-body">
+            <figcaption className="mt-2 font-body text-[13px] text-gray-brand max-md:px-6">
               {caption}
             </figcaption>
           )}
@@ -239,7 +251,7 @@ function SingleMedia({ block }: { block: any }) {
 
     // Direct .mp4 file
     return (
-      <figure className="w-full mb-[2px] relative bg-gray-brand/10">
+      <figure className={`relative mb-[2px] bg-gray-brand/10 ${BLEED}`}>
         <video
           src={video}
           autoPlay
@@ -249,7 +261,7 @@ function SingleMedia({ block }: { block: any }) {
           className="w-full max-h-[88svh] object-contain"
         />
         {caption && (
-          <figcaption className="mt-2 text-[13px] text-gray-brand font-body">
+          <figcaption className="mt-2 font-body text-[13px] text-gray-brand max-md:px-6">
             {caption}
           </figcaption>
         )}
@@ -277,7 +289,7 @@ function SingleMedia({ block }: { block: any }) {
 
     if (isGif) {
       return (
-        <figure className="w-full mb-[2px]">
+        <figure className={`mb-[2px] ${BLEED}`}>
           <MediaFrame frame={frame}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -287,7 +299,7 @@ function SingleMedia({ block }: { block: any }) {
             />
           </MediaFrame>
           {caption && (
-            <figcaption className="mt-2 text-[13px] text-gray-brand font-body">
+            <figcaption className="mt-2 font-body text-[13px] text-gray-brand max-md:px-6">
               {caption}
             </figcaption>
           )}
@@ -298,7 +310,7 @@ function SingleMedia({ block }: { block: any }) {
     const imageUrl = projectImageUrl("single", file);
 
     return (
-      <figure className="w-full mb-[2px]">
+      <figure className={`mb-[2px] ${BLEED}`}>
         <MediaFrame frame={frame}>
           <Image
             src={imageUrl}
@@ -313,7 +325,7 @@ function SingleMedia({ block }: { block: any }) {
           <ImageLoadIndicator show={single.showIndicator} />
         </MediaFrame>
         {caption && (
-          <figcaption className="mt-2 text-[13px] text-gray-brand font-body">
+          <figcaption className="mt-2 font-body text-[13px] text-gray-brand max-md:px-6">
             {caption}
           </figcaption>
         )}
@@ -348,7 +360,7 @@ function DualMedia({ block }: { block: any }) {
 
   return (
     <div
-      className="relative flex w-full items-center gap-[2px] mb-[2px]"
+      className={`relative mb-[2px] flex items-center gap-[2px] ${BLEED}`}
       data-media-row
     >
       {leftUrl && (
