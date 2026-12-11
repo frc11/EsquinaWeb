@@ -60,15 +60,10 @@ export const ES: Dictionary = {
   },
 
   team: {
-    // Cinco líneas centradas, con los cortes elegidos y medidos: la más ancha da
-    // 1333 px a 40 px contra los 1434 de la inglesa, así que el bloque en
-    // castellano nunca se parte antes que el inglés.
     intro: [
-      "<b>ESQUINA ESTUDIO</b>™ es un estudio de diseño dedicado a construir",
-      "marcas y a dar forma a las ideas con claridad, intención",
-      "e identidad visual. Ayudamos a startups a convertir su visión",
-      "en negocios profesionales y visualmente potentes, y también",
-      "a marcas establecidas a repensar y elevar su identidad.",
+      "",
+      "ESQUINA ESTUDIO™",
+      " es un estudio de diseño dedicado a construir marcas y a dar forma a las ideas con claridad, intención e identidad visual. Ayudamos a startups a convertir su visión en negocios profesionales y visualmente potentes, y también a marcas establecidas a repensar y elevar su identidad.",
     ],
     // El guion largo vuelve al castellano, y con él se cierra el pendiente que
     // dejó el commit `046e601` (fuera de sprint, 2026-08-26): había cambiado el
@@ -93,7 +88,7 @@ export const ES: Dictionary = {
       "Nos mueve la curiosidad por seguir aprendiendo, entender otras formas de trabajar y descubrir nuevas posibilidades dentro de la industria. Queremos que Esquina Estudio crezca con nosotras: manteniendo nuestra identidad, pero siempre abierta a nuevas ideas, influencias y formas de hacer.",
       "Sobre todo, queremos seguir acompañando a personas que están construyendo algo propio, transformando ideas en marcas con intención, carácter y una identidad que les pertenezca.",
     ],
-    sections: ["EL EQUIPO", "NUESTRO ENFOQUE", "HACIA DÓNDE VAMOS"],
+    sections: ["QUIÉNES SOMOS", "EL EQUIPO", "NUESTRO ENFOQUE", "HACIA DÓNDE VAMOS"],
     photoAlt: "El equipo de ESQUINA ESTUDIO",
   },
 

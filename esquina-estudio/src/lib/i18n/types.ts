@@ -106,8 +106,12 @@ export interface Dictionary {
   };
 
   readonly team: {
-    /** Intro centrado. Los cortes son de diseño y van explícitos. */
-    readonly intro: readonly string[];
+    /**
+     * La sección 01, «Quiénes somos» (R6/F3): un solo párrafo con la marca en
+     * énfasis, partido en tres como `whoWeAre` —antes, lo de la marca, el resto—
+     * y sin cortes de línea: el navegador decide dónde corta.
+     */
+    readonly intro: readonly [string, string, string];
     /**
      * Primer párrafo de la sección 01, partido en tres porque el del medio —los
      * dos nombres— va en `font-medium`. Los extremos llevan sus espacios como en
@@ -135,13 +139,11 @@ export interface Dictionary {
      * **Un párrafo es una entrada del arreglo y el navegador decide dónde corta.**
      * El separador entre párrafos es la estructura, no un carácter. Con eso se
      * fueron el `split`, el `whitespace-pre-line` y el parche del `space-y-0`.
-     * (`intro` es otra cosa y por eso sigue como está: sus cinco entradas son un
-     * corte de composición medido a 40 px, no párrafos.)
      */
     readonly bio: readonly string[];
     readonly approach: readonly string[];
     readonly headed: readonly string[];
-    readonly sections: readonly [string, string, string];
+    readonly sections: readonly [string, string, string, string];
     readonly photoAlt: string;
   };
 

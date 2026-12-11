@@ -37,11 +37,9 @@ export const EN: Dictionary = {
 
   team: {
     intro: [
-      "<b>ESQUINA ESTUDIO</b>™ is a design studio focused on building brands",
-      "and shaping ideas with clarity, intention, and strong visual identity.",
-      "We help startups turn their vision into professional, visually",
-      "compelling businesses, while also working with established",
-      "brands to rethink and elevate their identity.",
+      "",
+      "ESQUINA ESTUDIO™",
+      " is a design studio focused on building brands and shaping ideas with clarity, intention, and strong visual identity. We help startups turn their vision into professional, visually compelling businesses, while also working with established brands to rethink and elevate their identity.",
     ],
     whoWeAre: [
       "We're ",
@@ -65,7 +63,7 @@ export const EN: Dictionary = {
       "We're driven by curiosity: the desire to keep learning, understand different ways of working, and discover new possibilities within the industry. We want Esquina Estudio to grow alongside us — staying true to who we are while remaining open to new ideas, influences, and ways of creating.",
       "Above all, we want to continue supporting people who are building something of their own, turning ideas into brands with intention, character, and an identity that feels truly their own.",
     ],
-    sections: ["THE TEAM", "OUR APPROACH", "WHERE WE ARE HEADED"],
+    sections: ["WHO WE ARE", "THE TEAM", "OUR APPROACH", "WHERE WE ARE HEADED"],
     photoAlt: "ESQUINA ESTUDIO team",
   },
 

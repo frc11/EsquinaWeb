@@ -211,7 +211,7 @@ export const SERVICE_PACKS: ServicePackList = [
           "We turn our findings into a strategic roadmap, defining priorities, opportunities, and the tools or resources needed to bring them to life",
       },
     ],
-    price: "$200",
+    price: "USD 85",
     quoteLabel: "BOOK A CONSULTATION",
     quoteNote:
       "100% of investment credited toward any branding pack you start with us",
@@ -426,7 +426,7 @@ export const SERVICE_PACKS_ES: ServicePackList = [
           "Convertimos los hallazgos en un plan de acción concreto, identificando oportunidades y definiendo el mejor camino para avanzar",
       },
     ],
-    price: "$200",
+    price: "U$D 85",
     quoteLabel: "SOLICITAR CONSULTORÍA",
     quoteNote:
       "El 100% de la inversión se acredita al pack de branding que arranques con nosotras",

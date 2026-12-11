@@ -16,44 +16,8 @@ const TEAM_ASIDE_DELAY = TEAM_REVEAL_DELAY - 0.2;
 const TEAM_TEXT_DELAY = TEAM_ASIDE_DELAY + TEAM_REVEAL_DURATION - 0.4;
 const TEAM_IMAGE_DELAY = TEAM_TEXT_DELAY;
 
-function StudioIntro() {
-  const { t } = useLocale();
-
-  return (
-    <RevealOnScroll delay={0.5}>
-      {/*
-        Alineado a la izquierda debajo de 1024 (R2/F12.1): lo pidieron las
-        clientas —«alinear el texto a la izquierda siempre en la versión movil»,
-        `docs/archivo/mockups/r2-mob-03.jpg`— y es **solo para Team**. Los otros
-        bloques centrados del sitio no se tocan: la anotación está hecha sobre
-        esta pantalla, y en su propio mockup de la galería la frase sigue
-        centrada. De `lg` para arriba el intro sigue centrado.
-      */}
-      <section className="mx-auto w-full text-left font-body text-[22px] leading-[1.2] text-off-black md:text-[32px] lg:text-center lg:text-[40px]">
-        {t.team.intro.map((line, index) => (
-          <p
-            key={index}
-            className="mb-0"
-            dangerouslySetInnerHTML={{ __html: line }}
-          />
-        ))}
-      </section>
-    </RevealOnScroll>
-  );
-}
-
-function TeamVideo() {
-  return (
-      <div className="mx-auto flex h-[clamp(260px,42svh,520px)] w-full max-w-[1500px] items-center justify-center border border-off-black/10 bg-gray-brand/20">
-        <span className="font-body text-sm uppercase tracking-wider text-gray-brand">
-          VIDEO O GIF
-        </span>
-      </div>
-  );
-}
-
 /**
- * Una sección de Team. **Un solo camino de render para las tres** (R2/F6).
+ * Una sección de Team. **Un solo camino de render para las cuatro** (R2/F6; R6/F3 sumó la `01`).
  *
  * Hasta R2 había dos: la `01` estaba escrita a mano dentro de un `id === "01"`
  * —un párrafo con énfasis más la `bio` en un `<p>` suelto— y las otras dos
@@ -63,8 +27,8 @@ function TeamVideo() {
  * de `headed`, compensado con un `space-y-0` que solo se aplicaba a la `03`.
  *
  * Ahora el copy llega **ya partido en párrafos** y este componente los renderiza
- * igual en las tres, con el mismo `space-y-8`. Lo único que distingue a la `01`
- * es que su primer párrafo lleva énfasis intra-línea, y para eso alcanza una
+ * igual en todas, con el mismo `space-y-8`. Lo único que distingue a las dos
+ * primeras es que su primer párrafo lleva énfasis intra-línea, y para eso alcanza una
  * prop opcional: no hay una rama por sección.
  */
 function TeamSubsection({
@@ -74,12 +38,12 @@ function TeamSubsection({
   paragraphs,
   showSlide = false,
 }: {
-  /** El número de la sección (`01`, `02`, `03`); es rótulo, no comportamiento. */
+  /** El número de la sección (`01` a `04`); es rótulo, no comportamiento. */
   id: string;
   label: string;
   /**
    * Párrafo con énfasis intra-línea, partido en tres: lo de antes, los nombres
-   * y lo de después. Hoy solo lo lleva la sección `01`. Los espacios de los
+   * y lo de después. Lo llevan la `01` (la marca) y la `02` (los dos nombres). Los espacios de los
    * extremos viven en los strings, así que la puntuación se escribe literal.
    */
   lead?: readonly [string, string, string];
@@ -90,7 +54,10 @@ function TeamSubsection({
   const teamPhoto = useImageLoad();
 
   return (
-    <section className="grid grid-cols-1 gap-8 md:grid-cols-[235px_minmax(0,1fr)] md:gap-[60px]">
+    <section
+      data-team-section
+      className="grid grid-cols-1 gap-8 md:grid-cols-[235px_minmax(0,1fr)] md:gap-[60px]"
+    >
       <RevealOnScroll
         delay={TEAM_ASIDE_DELAY}
         duration={TEAM_REVEAL_DURATION}
@@ -178,27 +145,29 @@ export default function TeamSection() {
   const { t } = useLocale();
 
   return (
-    <main className="mb-16 px-6 pb-16 md:mb-32 md:px-12">
-      <section className="flex min-h-[calc(100svh-var(--header-height,96px))] flex-col items-start justify-start gap-[clamp(20px,3svh,34px)] pb-[clamp(24px,4svh,48px)] pt-[clamp(40px,7svh,78px)] lg:items-center">
-        <StudioIntro />
-        <TeamVideo />
-      </section>
+    <main className="mb-16 px-6 pb-16 pt-12 md:mb-32 md:px-12 md:pt-20">
       <div className="space-y-20 md:space-y-32">
         <TeamSubsection
           id="01"
           label={t.team.sections[0]}
+          lead={t.team.intro}
+          paragraphs={[]}
+        />
+        <TeamSubsection
+          id="02"
+          label={t.team.sections[1]}
           lead={t.team.whoWeAre}
           paragraphs={t.team.bio}
           showSlide
         />
         <TeamSubsection
-          id="02"
-          label={t.team.sections[1]}
+          id="03"
+          label={t.team.sections[2]}
           paragraphs={t.team.approach}
         />
         <TeamSubsection
-          id="03"
-          label={t.team.sections[2]}
+          id="04"
+          label={t.team.sections[3]}
           paragraphs={t.team.headed}
         />
       </div>
