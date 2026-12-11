@@ -28,14 +28,10 @@ export default function SiteLayout({
         <Navbar />
         <PageTransitionShell>
           <main data-site-scope className="pt-[var(--header-height)]">{children}</main>
+          {/* En el flujo, entre el contenido y el footer (R6/F5). */}
+          <BackToTop />
           <Footer />
         </PageTransitionShell>
-        {/*
-          Fuera de `PageTransitionShell` a propósito: ese árbol baja de opacidad
-          entero durante la transición de ruta, y el botón tiene que quedarse
-          quieto —igual que el Navbar, que tampoco está adentro—.
-        */}
-        <BackToTop />
       </RouteTransitionProvider>
     </SmoothScrollProvider>
   );

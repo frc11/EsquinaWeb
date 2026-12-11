@@ -1,0 +1,47 @@
+PASS B1 /services 320 existe, estático y entre el contenido y el footer — position static · contenido termina en 7824.5 < botón 7840.5–7884.5 < footer 7916.5 · borde derecho 296.0 de 320
+PASS B2 /services 320 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /services 320 el toque lleva a scrollY 0 — scrollY 7515 → 0 (sin Lenis)
+PASS B4 /services 320 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /team 320 existe, estático y entre el contenido y el footer — position static · contenido termina en 3633.0 < botón 3649.0–3693.0 < footer 3725.0 · borde derecho 296.0 de 320
+PASS B2 /team 320 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /team 320 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 3323 → 0 · animatedScroll 0
+PASS B4 /team 320 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /work 320 existe, estático y entre el contenido y el footer — position static · contenido termina en 3147.8 < botón 3163.8–3207.8 < footer 3239.8 · borde derecho 296.0 de 320
+PASS B2 /work 320 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /work 320 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 2838 → 0 · animatedScroll 0
+PASS B4 /work 320 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /work/la-nueva-estancia-veterinary 320 existe, estático y entre el contenido y el footer — position static · contenido termina en 3298.4 < botón 3314.4–3358.4 < footer 3390.4 · borde derecho 296.0 de 320
+PASS B2 /work/la-nueva-estancia-veterinary 320 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /work/la-nueva-estancia-veterinary 320 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 2989 → 0 · animatedScroll 0
+PASS B4 /work/la-nueva-estancia-veterinary 320 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /services 390 existe, estático y entre el contenido y el footer — position static · contenido termina en 7659.0 < botón 7675.0–7719.0 < footer 7751.0 · borde derecho 366.0 de 390
+PASS B2 /services 390 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /services 390 el toque lleva a scrollY 0 — scrollY 7330 → 0 (sin Lenis)
+PASS B4 /services 390 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /team 390 existe, estático y entre el contenido y el footer — position static · contenido termina en 3260.5 < botón 3276.5–3320.5 < footer 3352.5 · borde derecho 366.0 de 390
+PASS B2 /team 390 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /team 390 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 2932 → 0 · animatedScroll 0
+PASS B4 /team 390 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /work 390 existe, estático y entre el contenido y el footer — position static · contenido termina en 3763.8 < botón 3779.8–3823.8 < footer 3855.8 · borde derecho 366.0 de 390
+PASS B2 /work 390 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /work 390 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 3435 → 0 · animatedScroll 0
+PASS B4 /work 390 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B1 /work/la-nueva-estancia-veterinary 390 existe, estático y entre el contenido y el footer — position static · contenido termina en 3686.8 < botón 3702.8–3746.8 < footer 3778.8 · borde derecho 366.0 de 390
+PASS B2 /work/la-nueva-estancia-veterinary 390 área táctil ≥ 44 — 123.3 × 44.0 px
+PASS B3 /work/la-nueva-estancia-veterinary 390 el toque lleva a scrollY 0 y animatedScroll 0 — scrollY 3358 → 0 · animatedScroll 0
+PASS B4 /work/la-nueva-estancia-veterinary 390 elementFromPoint sobre cada link del footer devuelve el link — 4/4 links: CONTACT US, POWERED BY develOP, INSTAGRAM, LINKEDIN
+PASS B5 / 390 sin botón de volver arriba — visible: false
+PASS B5 /contact 390 sin botón de volver arriba — visible: false
+PASS B5 /fun-gallery 390 sin botón de volver arriba — visible: false
+PASS B5 /contact/success 390 sin botón de volver arriba — visible: false
+PASS B5 /services 1024 sin botón de volver arriba — visible: false
+PASS B5 /services 1366 sin botón de volver arriba — visible: false
+PASS B5 /team 1024 sin botón de volver arriba — visible: false
+PASS B5 /team 1366 sin botón de volver arriba — visible: false
+PASS B5 /work 1024 sin botón de volver arriba — visible: false
+PASS B5 /work 1366 sin botón de volver arriba — visible: false
+PASS B5 /work/la-nueva-estancia-veterinary 1024 sin botón de volver arriba — visible: false
+PASS B5 /work/la-nueva-estancia-veterinary 1366 sin botón de volver arriba — visible: false
+PASS S alcance de archivos — 26 archivos cambiados contra main, 0 fuera de lo permitido
+
+45/45 aserciones en verde, 0 en rojo
