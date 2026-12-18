@@ -176,13 +176,13 @@ export default function TeamSection() {
           label={t.team.sections[0]}
           lead={t.team.intro}
           paragraphs={[]}
+          showSlide
         />
         <TeamSubsection
           id="02"
           label={t.team.sections[1]}
           lead={t.team.whoWeAre}
           paragraphs={t.team.bio}
-          showSlide
         />
         <TeamSubsection
           id="03"
