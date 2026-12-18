@@ -1,6 +1,7 @@
 "use client";
 
-import Image from "next/image";
+import { useEffect, useRef } from "react";
+import { usePrefersReducedMotion } from "@/components/layout/RouteTransitionProvider";
 import ImageLoadIndicator, {
   useImageLoad,
 } from "@/components/ui/ImageLoadIndicator";
@@ -52,6 +53,25 @@ function TeamSubsection({
 }) {
   const { t } = useLocale();
   const teamPhoto = useImageLoad();
+  const reduceMotion = usePrefersReducedMotion();
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  // El hook arranca en `false` (contrato de hidratación), así que el HTML
+  // servido lleva `autoPlay`; con la preferencia activa se corta acá, en el
+  // primer efecto, y el video queda quieto en su primer cuadro (= el póster).
+  // Si la preferencia vuelve a `false`, reanuda.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (reduceMotion) {
+      video.pause();
+      video.currentTime = 0;
+    } else {
+      void video.play().catch(() => {
+        // Autoplay bloqueado por el navegador: queda en el póster.
+      });
+    }
+  }, [reduceMotion]);
 
   return (
     <section
@@ -120,16 +140,20 @@ function TeamSubsection({
               anillo cae centrado sobre ese hueco y no mueve nada.
             */}
             <div className="relative mt-12 w-full overflow-hidden bg-gray-brand/20 text-off-black md:mt-24">
-              <Image
-                src="/projects/team.jpg"
-                alt={t.team.photoAlt}
-                width={1600}
-                height={900}
-                // El `calc()` del término de escritorio es a propósito: ver la
-                // nota sobre `sizes` en `src/lib/mobile-layout.ts`.
-                sizes="(max-width: 767.98px) calc(100vw - 48px), calc(80vw)"
+              <video
+                ref={videoRef}
+                src="/projects/team.mp4"
+                poster="/projects/team-poster.jpg"
+                aria-label={t.team.photoAlt}
+                width={1920}
+                height={1440}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
                 className="h-auto w-full"
-                onLoad={teamPhoto.onLoad}
+                onLoadedData={teamPhoto.onLoad}
                 onError={teamPhoto.onError}
               />
               <ImageLoadIndicator show={teamPhoto.showIndicator} />
